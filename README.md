@@ -223,37 +223,10 @@ Bengaluru leads, but Cuttack and Surat are very close behind — showing strong 
 
 ---
 
-## 🚀 Getting Started
-
 ### Prerequisites
 
 - **Power BI Desktop** (free) — [Download here](https://powerbi.microsoft.com/en-us/desktop/)
 - Microsoft Excel (to view the raw dataset - https://github.com/omjoshi28/SALES_DASHBOARD_2023-2024/blob/main/SALES_DATASET.xlsx)
-
-### Steps
-
-1. **Clone this repository**
-   ```bash
-   git clone https://github.com/omjoshi28/SALES_DASHBOARD_2023-2024
-   cd SALES_DASHBOARD_2023-2024
-   ```
-
-2. **Open the dashboard**
-   ```
-   Double-click: SALES_DASHBOARD_2023-2024.pbix
-   ```
-
-3. **Refresh data** (if prompted)
-   - Go to **Home → Transform Data → Data Source Settings**
-   - Point the source to `SALES_DATASET.xlsx` in the repo folder
-   - Click **Refresh**
-
-4. **Explore**
-   - Use the **Year slicer** to toggle 2023/2024
-   - Use the **Order ID slicer** for order-level drill-through
-   - Click any region or category to cross-filter all other visuals
-
----
 
 ## 📁 Project Structure
 
